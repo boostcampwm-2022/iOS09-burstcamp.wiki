@@ -1,0 +1,79 @@
+<h1> 🏠 Home </h1>
+  <ul>
+    <li><a href="">앱 소개</a></li>
+    <li><a href="">팀 소개</a></li>
+    <li><a href="">자기 소개</a></li>
+  </ul>
+
+<h1> 🌈 기획 및 디자인 </h1>
+  <ul>
+    <li><a href="">기획서</a></li>
+  </ul>
+
+<h1> 📌 Team Rule </h1>
+  <ul>
+    <li><a href="">그라운드 룰</a></li>
+    <li>
+      <a href="">Github</a>
+      <ul>
+       <li>PR 컨벤션</li>
+       <li>Commit 컨벤션</li>
+       <li>Issue 컨벤션</li>
+       <li>리뷰시 확인 사항</li>
+      </ul>
+    </li>
+    <li><a href="">Swift 컨벤션</a></li>
+  </ul>
+
+<h1> 👨‍👩‍👧‍👦 미팅 </h1>
+  <details>
+    <summary>
+      데일리 스크럼
+    </summary>
+    <ul>
+      <li><a href="">1주차 스크럼</a></li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      스프린트
+    </summary>
+    <ul>
+      <li><a href="">1주차 스프린트</a></li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      피어세션
+    </summary>
+    <ul>
+      <li><a href="">1주차 피어세션</a></li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      멘토링
+    </summary>
+    <ul>
+      <li><a href="">1주차 멘토링</a></li>
+    </ul>
+  </details>
+  <details>
+    <summary>
+      회고록
+    </summary>
+    <ul>
+      <li><a href="">1주차 회고록</a></li>
+    </ul>
+  </details>
+
+<h1> 💻 개발 </h1>
+  <ul>
+    <li><a href="">기술 스택</a></li>
+  </ul>
+
+<h1> 🎤 발표 </h1>
+  <ul>
+    <li><a href="">발표 자료</a></li>
+    <li><a href="">데모 영상</a></li>
+  </ul>
