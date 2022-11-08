@@ -1,4 +1,4 @@
-<h1> 🏠 Home </h1>
+<h1> <a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki#home">🏠 Home </a> </h1>
   <ul>
     <li><a href="">앱 소개</a></li>
     <li><a href="">팀 소개</a></li>
