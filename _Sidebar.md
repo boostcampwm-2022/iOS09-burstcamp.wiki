@@ -1,11 +1,11 @@
 <h1> <a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki#home">🏠 Home </a> </h1>
 
-<h1> 🌈 기획 및 디자인 </h1>
+<h2> 🌈 기획 및 디자인 </h2>
   <ul>
     <li><a href="">기획서</a></li>
   </ul>
 
-<h1> 📌 Team Rule </h1>
+<h2> 📌 Team Rule </h2>
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
     <li>
@@ -20,7 +20,7 @@
     <li><a href="">Swift 컨벤션</a></li>
   </ul>
 
-<h1> 👨‍👩‍👧‍👦 미팅 </h1>
+<h2> 👨‍👩‍👧‍👦 미팅 </h2>
   <details>
     <summary>
       데일리 스크럼
@@ -62,12 +62,12 @@
     </ul>
   </details>
 
-<h1> 💻 개발 </h1>
+<h2> 💻 개발 </h2>
   <ul>
     <li><a href="">기술 스택</a></li>
   </ul>
 
-<h1> 🎤 발표 </h1>
+<h2> 🎤 발표 </h2>
   <ul>
     <li><a href="">발표 자료</a></li>
     <li><a href="">데모 영상</a></li>
