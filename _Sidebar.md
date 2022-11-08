@@ -26,7 +26,7 @@
       데일리 스크럼
     </summary>
     <ul>
-      <li><a href="">1주차 스크럼</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차 스크럼</a></li>
     </ul>
   </details>
   <details>
