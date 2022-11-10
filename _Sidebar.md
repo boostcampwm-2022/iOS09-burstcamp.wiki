@@ -50,7 +50,7 @@
       멘토링
     </summary>
     <ul>
-      <li><a href="">1주차 멘토링</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</a></li>
     </ul>
   </details>
   <details>
