@@ -65,6 +65,7 @@
 <h2> 💻 개발 </h2>
   <ul>
     <li><a href="">기술 스택</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-SwiftLint">SwiftLint</a></li>
   </ul>
 
 <h2> 🎤 발표 </h2>
