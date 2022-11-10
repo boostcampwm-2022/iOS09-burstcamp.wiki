@@ -17,7 +17,7 @@
        <li>리뷰시 확인 사항</li>
       </ul>
     </li>
-    <li><a href="">Swift 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Swift-%EC%BB%A8%EB%B2%A4%EC%85%98">Swift 컨벤션</a></li>
   </ul>
 
 <h2> 👨‍👩‍👧‍👦 미팅 </h2>
