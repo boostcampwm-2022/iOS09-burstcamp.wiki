@@ -1,24 +1,115 @@
 ## 목차
-- [SwiftLint 적용을 위한 컨벤션](#swiftlint-적용을-위한-컨벤션)
-- [사용법](#사용법)
 - [업데이트 날짜](#업데이트-날짜)
-- [Lint Default Configuration](#lint-default-configuration)
-- [프로젝트 Configuration](#프로젝트-configuration)
-- [Disabled Rules](#disabled-rules)
-- [Opt in Rules](#opt-in-rules)
-- [프로젝트 yml 파일](#프로젝트-yml-파일)
+- [SwiftLint 적용을 위한 컨벤션](#swiftlint-적용을-위한-컨벤션)
+- [적용](#적용)
+  - [프로젝트 설정](#프로젝트-설정)
+  - [설정 파일](#설정-파일)
+    - [.swiftlint.yml](#swiftlintyml)
+    - [.swiftlint.auto.yml](#swiftlintautoyml)
+    - [예외처리](#예외처리)
+- [문서](#문서)
+  - [Lint Default Configuration](#lint-default-configuration)
+  - [프로젝트 Configuration](#프로젝트-configuration)
+  - [Disabled Rules](#disabled-rules)
+  - [Opt in Rules](#opt-in-rules)
 - [출처](#출처)
-
-## SwiftLint 적용을 위한 컨벤션
-[얼죽아 Swift 컨벤션](https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Swift-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
-## 사용법
-
-각자 HomeBrew로 설치한다.
 
 ## 업데이트 날짜
 
 2022년 11월 10일 목요일
+
+## SwiftLint 적용을 위한 컨벤션
+[얼죽아 Swift 컨벤션](https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Swift-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+# 적용
+
+각자 HomeBrew로 설치한다.
+
+## 프로젝트 설정
+
+<details>
+<summary>파일 보기</summary>
+    
+```bash
+export PATH="$PATH:/opt/homebrew/bin"
+if which swiftlint > /dev/null; then
+  swiftlint --fix --config ".swiftlint.auto.yml" && swiftlint
+else
+  echo "warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint"
+fi
+```
+</details>
+
+## 설정 파일
+
+### .swiftlint.yml
+
+<details>
+<summary>파일 보기</summary>
+
+```
+disabled_rules:
+    
+opt_in_rules:
+  - empty_count
+  - empty_string
+  - empty_xctest_method
+  - file_name_no_space
+  - file_types_order
+  - force_unwrapping
+  - multiline_arguments
+  - multiline_function_chains
+  - multiline_parameters_brackets
+  - unused_import
+  - sorted_imports
+  - vertical_parameter_alignment_on_call
+  - vertical_whitespace_closing_braces
+  - weak_delegate
+      
+excluded:
+  - Pods
+  - AppDelegate.swift 
+  - SceneDelegate.swift
+    
+line_length: 100
+    
+file_length:
+  warning: 700
+  error: 700
+    
+identifier_name:
+  excluded:
+    - id
+    - URL
+```
+</details>
+
+### .swiftlint.auto.yml
+
+자동으로 수정되어야 하는 옵션의 경우 아래 파일에 추가한다.
+
+<details>
+<summary>파일 보기</summary>
+
+```swift
+whitelist_rules:
+  - leading_whitespace
+  - trailing_whitespace
+  - vertical_whitespace
+  - vertical_whitespace_closing_braces
+```
+</details>
+
+### 예외의 경우
+
+아래와 같이 주석을 추가하면 lint 대상에서 제외된다.
+
+단, 예외사항에 대해서 설명할 수 있어야 한다.
+
+```swift
+// swiftlint:disable:next force_unwrapping
+let url = URL(string: urlString)!
+```
 
 ## Lint Default Configuration
 
@@ -143,45 +234,6 @@
 - weak_delegate
     
     delegate 사용시 weak로 선언해줘야 함
-
-## 프로젝트 yml 파일
-
-```swift
-disabled_rules:
-
-opt_in_rules:
-  - empty_count
-  - empty_string
-  - empty_xctest_method
-  - file_name_no_space
-  - file_types_order
-  - force_unwrapping
-  - multiline_arguments
-  - multiline_function_chains
-  - multiline_parameters_brackets
-  - unused_import
-  - sorted_imports
-  - vertical_parameter_alignment_on_call
-  - vertical_whitespace_closing_braces
-  - weak_delegate
-  
-excluded:
-  - Pods
-	# TODO: Delegate 경로 지정
-  - AppDelegate.swift 
-  - SceneDelegate.swift
-
-line_length: 100
-
-file_length:
-  warning: 700
-  error: 700
-
-identifier_name:
-  excluded:
-    - id
-    - URL
-```
 
 ## 출처
 
