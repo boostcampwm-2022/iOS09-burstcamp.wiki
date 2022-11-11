@@ -34,7 +34,7 @@
       스프린트
     </summary>
     <ul>
-      <li><a href="">1주차 스프린트</a></li>
+      <li><a href="">2주차 스프린트</a></li>
     </ul>
   </details>
   <details>
@@ -42,7 +42,7 @@
       피어세션
     </summary>
     <ul>
-      <li><a href="">1주차 피어세션</a></li>
+      <li><a href="">2주차 피어세션</a></li>
     </ul>
   </details>
   <details>
