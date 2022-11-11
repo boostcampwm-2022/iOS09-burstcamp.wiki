@@ -9,7 +9,7 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
     <li>
-      <a href="">Github</a>
+      Github
       <ul>
        <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/PR-%EB%B0%A9%EC%8B%9D">PR 방식</a></li>
        <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Commit-%EB%B0%A9%EC%8B%9D">Commit 방식</a></li>
