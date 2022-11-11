@@ -78,6 +78,5 @@
 
 <h2> 🎤 발표 </h2>
   <ul>
-    <li><a href="">발표 자료</a></li>
-    <li><a href="">데모 영상</a></li>
+    <li><a href="https://drive.google.com/file/d/1sN_qABmoTb_ywVdxsy8XwFCULjLteUwM/view?usp=sharing">1주차 설계 공유</a></li>
   </ul>
