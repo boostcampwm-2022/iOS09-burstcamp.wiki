@@ -11,10 +11,10 @@
     <li>
       <a href="">Github</a>
       <ul>
-       <li>PR 컨벤션</li>
-       <li>Commit 컨벤션</li>
-       <li>Issue 컨벤션</li>
-       <li>리뷰시 확인 사항</li>
+       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/PR-%EB%B0%A9%EC%8B%9D">PR 방식</a></li>
+       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Commit-%EB%B0%A9%EC%8B%9D">Commit 방식</a></li>
+       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Issue-%EA%B4%80%EB%A6%AC">Issue 관리</a></li>
+       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EB%A6%AC%EB%B7%B0-%EB%B0%A9%EC%8B%9D">리뷰 방식</a></li>
       </ul>
     </li>
     <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Swift-%EC%BB%A8%EB%B2%A4%EC%85%98">Swift 컨벤션</a></li>
