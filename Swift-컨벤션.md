@@ -239,7 +239,33 @@ class CartViewController: UIViewController {
       return
     }
     ```
+
+- Switch 문 작성시 한 줄에 작성할 수 있으면, 한 줄에 다 작성합니다. 한 줄 최대 길이를 넘어가면 줄바꿈을 합니다.
     
+    ```swift
+    // 좋은 예
+    switch self {
+    	case .home: return "home"
+    	case .mypage: return "mypage"
+    }
+    
+    // 좋은 예 : 한 줄 최대길이를 넘어 줄바꿈을 했다
+    switch self {
+    	case .home:
+    		return "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    	case .mypage:
+    		return "Lorem Ipsum is simply dummy text of the printing and typesetting industry."
+    }
+    
+    // 나쁜 예
+    switch self {
+    	case .home:
+    		return "home"
+    	case .mypage:
+    		return "mypage"
+    }
+    
+    ```    
 
 ### 최대 줄 길이
 
@@ -698,7 +724,7 @@ extension String {
 | 버전 | 날짜 | 업데이트 내용 |
 |:---:|:---:|:---:|
 |1.0 | 11 / 10 | 초안 |
-
+|1.1.0 | 11 / 15 | 줄바꿈 - Switch 추가 |
 
 ## 출처
 
