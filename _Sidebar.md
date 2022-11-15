@@ -3,6 +3,7 @@
 <h2> 🌈 기획 및 디자인 </h2>
   <ul>
     <li><a href="">기획서</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EB%94%94%EC%9E%90%EC%9D%B8">디자인</a></li>
   </ul>
 
 <h2> 📌 Team Rule </h2>
