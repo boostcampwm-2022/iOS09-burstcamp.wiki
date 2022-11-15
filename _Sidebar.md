@@ -82,4 +82,4 @@
   <ul>
     <li><a href="https://drive.google.com/file/d/1sN_qABmoTb_ywVdxsy8XwFCULjLteUwM/view?usp=sharing">1주차 설계 공유</a></li>
   </ul>
-<h2> 🐕 자유게시판 </h2>
+<h2><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90">🐕 자유게시판</a></h2>
