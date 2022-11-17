@@ -63,7 +63,14 @@
     
     }
     ```
+
+- Extension : 기본은 파일+기능으로 적는다. 파일 하나에 기능이 많아지면 + 만 사용해 암시적으로 적는다.
     
+    ```
+    기본 -> String+Regex
+    파일에 기능이 많아짐 -> String+
+    ```    
+
 - Unit Test 파일의 경우 테스트 기능 + Tests를 적어준다.
     
     ```swift
@@ -86,71 +93,77 @@
 
 ### 파일 구조
 
-(추후 수정 예정)
-
 - Scene 단위로 폴더를 만들고 그 안에서 View, Model 등을 나눈다.
     
-    ```
-    // 예시
-    | MyApp
-    	| App
-    		- AppDelegate.Swift
-    		- SceneDelegate.Swift
-    		- Asset
-    		- userInfo
-    	| Manager
-    		| Network
-    	| Main
-    		| Home
-    			- HomeViewController.Swift
-    			- HomeViewModel.Swift
-    			| Model
-    				- MovieInfo.Swift
-    			| View
-    				- MovieInfoView.Swift 		
-    	| Coordinator
-    	| Model
-    	| Extensions
-    		| String
-    			- String+Regex
-    			- String+Won
-    		| UIColor
-    | MyApp_Tests
-    	- SignUpRegexTests
-    | MyApp_UITests
-    	- LoginUITests
-    
-    ```
+```
+#예시
+GoogleService-Info #plist
+Service-Info #plist
+.swiftlint
+.swiltlint.auto
+.swiftgen
+| EolJuga
+	| App  #앱 첫 실행 관련
+		- AppDelegate.Swift
+		- SceneDelegate.Swift
+		- Info
+		- LaunchScreen
+	| Service #서비스 로직 네트워크, 캐시 등
+		| Network
+    | Cache
+	| Scene
+    | Auth 
+    | Tab
+			| Home
+				- HomeViewController.Swift
+				- HomeViewModel.Swift
+				| View
+					- HomeSomethingView.Swift 		
+      | 그 외 Tab View 들
+	| Coordinator #코디네이터 파일 다 모아둠
+	| Model # 앱에서 사용할 모델
+  | Resources #이미지, 컬러 등을 모아둠. SwiftGen으로 생성된 파일도 포함
+	| Util
+    | Protocol #공통적으로 사용하는 프로토콜
+    | Contant #상수 rawValue를 저장
+    | Error #에러 관리
+		| Extensions # Swift 기본 프로퍼티 Extension 
+			| String 
+				- String+Regex 
+				- String+Won
+			| UIColor
+|EoljugaTests 
+	- SignUpRegexTests
+| EoljugaUITests
+	- LoginUITests
+```  
     
 
 ## 코드 레이아웃
 
 ### 들여쓰기
 
+   - tab으로 사용한다. (tab은 xcode에서 4칸)   
     
-   - tab으로 사용한다. (tab은 xcode에서 4칸)
-    
-    ```swift
-    extension String {
-    		func isValidRegex(_ regex: String) -> Bool {
-    				//
-    		} 
-    }
-    ```
-    
-
+ ```swift
+ extension String {
+    func isValidRegex(_ regex: String) -> Bool {
+    		//
+    	} 
+ }
+ ```
+ 
 ### 띄어쓰기
     
-    - 공백문자 기본값은 유니코드 가로 공간 문자(U+0020) (= space 바 한 칸) 이다.
+- 공백문자 기본값은 유니코드 가로 공간 문자(U+0020) (= space 바 한 칸) 이다.   
+  `:` , `,` 의 경우 띄어쓰기는 뒤에만 사용한다.
     
-    `:` , `,` 의 경우 띄어쓰기는 뒤에만 사용한다.
+```swift
+   let example: Int = 1
+   func addTwoInts(a: Int, b: Int) {
     
-    ```swift
-    let example: Int = 1
-    func addTwoInts(a: Int, b: Int) {
-    
-    }
-    ```
+   }
+```
     
     그 외 `→` 나 `{`, `}`  는 앞 뒤로 띄어쓰기를 한다.
     
@@ -725,6 +738,7 @@ extension String {
 |:---:|:---:|:---:|
 |1.0 | 11 / 10 | 초안 |
 |1.1.0 | 11 / 15 | 줄바꿈 - Switch 추가 |
+|1.2.0 | 11 / 17 | 파일구조 추가 |
 
 ## 출처
 
