@@ -12,13 +12,13 @@
     <li>
       Github
       <ul>
-       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/PR-%EB%B0%A9%EC%8B%9D">PR 방식</a></li>
-       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Commit-%EB%B0%A9%EC%8B%9D">Commit 방식</a></li>
-       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Issue-%EA%B4%80%EB%A6%AC">Issue 관리</a></li>
+       <li><a href="https://sseungmn.notion.site/PR-355dd9c116ac4c0b87d6f0efc985d451">PR 방식</a></li>
+       <li><a href="https://sseungmn.notion.site/Commit-05cdcb4d55e149b4acdc361ad7dab924">Commit 방식</a></li>
+       <li><a href="https://sseungmn.notion.site/Issus-49a6a9f61ac34cfbaa7a5798611dd241">Issue 관리</a></li>
        <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EB%A6%AC%EB%B7%B0-%EB%B0%A9%EC%8B%9D">리뷰 방식</a></li>
       </ul>
     </li>
-    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/Swift-%EC%BB%A8%EB%B2%A4%EC%85%98">Swift 컨벤션</a></li>
+    <li><a href="https://sseungmn.notion.site/Swift-00910faece5b454e80534e7c0f246c59">Swift 컨벤션</a></li>
   </ul>
 
 <h2> 👨‍👩‍👧‍👦 미팅 </h2>
