@@ -92,4 +92,6 @@
     <li><a href="https://drive.google.com/file/d/1beCg1zo_QayYRg-IJg8BouKy7FuIG4sI/view?usp=share_link">2주차 기술 공유 - 하늘이</a></li>
   </ul>
 
-<a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90">🐕 자유게시판</a></h2>
+<h2>
+<a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90">🐕 자유게시판</a>
+</h2>
