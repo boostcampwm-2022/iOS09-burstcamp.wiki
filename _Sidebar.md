@@ -44,7 +44,7 @@
       피어세션
     </summary>
     <ul>
-      <li><a href="">2주차 피어세션</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">2주차 피어세션</a></li>
     </ul>
   </details>
   <details>
