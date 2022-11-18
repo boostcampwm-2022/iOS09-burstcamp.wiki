@@ -544,7 +544,29 @@ Action 함수의 네이밍은 '주어 + 동사 + 목적어' 형태를 사용합�
 
 - 변수 이름에는 lowerCamelCase를 사용합니다.
 - 상수 이름에는 lowerCamelCase를 사용합니다.
-- 배열 초기화시 빈 값일 경우, 타입과 빈 배열을 적어준다
+
+- 프로퍼티 초기화시 타입을 안 적을 수 있으면 적지 않는다.
+    
+    ```swift
+    // 좋은 예
+    let loginViewModel = LoginViewModel()
+    
+    // 나쁜 예
+    let loginViewModel: LoginViewModel = LoginViewModel()
+    ```
+    
+- “프로토콜을 채택하는 객체”를 초기화
+    
+    ```swift
+    protocol Coordinator { }
+    
+    class AuthCooordinator: Coordinator { }
+    
+    // 좋은 예
+    let childCoordinator: [Coordinator]
+    ```
+    
+- 논외: 배열 초기화시 빈 값일 경우, 타입과 빈 배열을 적어준다
     
     ```swift
     // 좋은 예
@@ -739,6 +761,7 @@ extension String {
 |1.0 | 11 / 10 | 초안 |
 |1.1.0 | 11 / 15 | 줄바꿈 - Switch 추가 |
 |1.2.0 | 11 / 17 | 파일구조 추가 |
+|1.3.0 | 11 / 18 | 코드 네이밍 프로퍼티에 추가 |
 
 ## 출처
 
