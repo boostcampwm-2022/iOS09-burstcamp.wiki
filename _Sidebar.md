@@ -81,8 +81,15 @@
     <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EB%8F%84%EC%A6%88%EC%96%B8~~">도즈언~</a></li>
   </ul>
 
-<h2> 🎤 발표 </h2>
+<h2> 🎤 팀 발표 </h2>
   <ul>
     <li><a href="https://drive.google.com/file/d/1sN_qABmoTb_ywVdxsy8XwFCULjLteUwM/view?usp=sharing">1주차 설계 공유</a></li>
+    <li><a href="https://drive.google.com/file/d/1XO-XRefFovfPKqBfcMMDIP9GxbIsp3-a/view?usp=share_link">2주차 데모</a></li>
   </ul>
-<h2><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90">🐕 자유게시판</a></h2>
+<h2>
+<h2> 🧑‍💻 기술 공유 </h2>
+  <ul>
+    <li><a href="https://drive.google.com/file/d/1beCg1zo_QayYRg-IJg8BouKy7FuIG4sI/view?usp=share_link">2주차 기술 공유 - 하늘이</a></li>
+  </ul>
+<h2>
+<a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90">🐕 자유게시판</a></h2>
