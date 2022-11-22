@@ -29,6 +29,7 @@
     <ul>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차 스크럼</a></li>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">2주차 스크럼</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">3주차 스크럼</a></li>
     </ul>
   </details>
   <details>
