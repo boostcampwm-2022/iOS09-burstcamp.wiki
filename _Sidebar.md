@@ -55,7 +55,8 @@
     </summary>
     <ul>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</a></li>
-      <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">2주차 멘토링</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">3주차 멘토링</a></li>
     </ul>
   </details>
   <details>
@@ -65,6 +66,7 @@
     <ul>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">1주차 팀 회고록</a></li>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">2주차 팀 회고록</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">3주차 팀 회고록</a></li>
     </ul>
   </details>
   <details>
@@ -74,6 +76,7 @@
     <ul>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">1주차 개인 회고록</a></li>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">2주차 개인 회고록</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D">3주차 개인 회고록</a></li>
     </ul>
   </details>
 
@@ -88,6 +91,7 @@
   <ul>
     <li><a href="https://drive.google.com/file/d/1sN_qABmoTb_ywVdxsy8XwFCULjLteUwM/view?usp=sharing">1주차 설계 공유</a></li>
     <li><a href="https://drive.google.com/file/d/1XO-XRefFovfPKqBfcMMDIP9GxbIsp3-a/view?usp=share_link">2주차 데모</a></li>
+    <li><a href="https://drive.google.com/file/d/1o95SvrdaPwAERO10-Q-exOpQi2CzHX43/view?usp=share_link">3주차 데모</a></li>
   </ul>
 
 <h2> 🧑‍💻 기술 공유 </h2>
