@@ -94,6 +94,7 @@
     <li><a href="https://drive.google.com/file/d/1sN_qABmoTb_ywVdxsy8XwFCULjLteUwM/view?usp=sharing">1주차 설계 공유</a></li>
     <li><a href="https://drive.google.com/file/d/1XO-XRefFovfPKqBfcMMDIP9GxbIsp3-a/view?usp=share_link">2주차 데모</a></li>
     <li><a href="https://drive.google.com/file/d/1o95SvrdaPwAERO10-Q-exOpQi2CzHX43/view?usp=share_link">3주차 데모</a></li>
+    <li><a href="https://drive.google.com/file/d/17ogdEHlLECdLJDcT_0t3UuOXViRTO2vT/view?usp=share_link">4주차 데모</a></li>
   </ul>
 
 <h2> 🧑‍💻 기술 공유 </h2>
