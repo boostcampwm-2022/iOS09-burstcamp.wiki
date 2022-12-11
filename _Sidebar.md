@@ -21,6 +21,28 @@
     <li><a href="https://sseungmn.notion.site/Swift-00910faece5b454e80534e7c0f246c59">Swift 컨벤션</a></li>
   </ul>
 
+<h2> 💻 개발 </h2>
+  <ul>
+    <li><a href="">기술 스택</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-SwiftLint">SwiftLint</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EB%8F%84%EC%A6%88%EC%96%B8~~">도즈언~</a></li>
+  </ul>
+
+<h2> 🎤 팀 발표 </h2>
+  <ul>
+    <li><a href="https://drive.google.com/file/d/1sN_qABmoTb_ywVdxsy8XwFCULjLteUwM/view?usp=sharing">1주차 설계 공유</a></li>
+    <li><a href="https://drive.google.com/file/d/1XO-XRefFovfPKqBfcMMDIP9GxbIsp3-a/view?usp=share_link">2주차 데모</a></li>
+    <li><a href="https://drive.google.com/file/d/1o95SvrdaPwAERO10-Q-exOpQi2CzHX43/view?usp=share_link">3주차 데모</a></li>
+    <li><a href="https://drive.google.com/file/d/17ogdEHlLECdLJDcT_0t3UuOXViRTO2vT/view?usp=share_link">4주차 데모</a></li>
+    <li><a href="https://drive.google.com/file/d/1GywhDgghjs_Y4gEB0dqTy00uKR0QunKj/view?usp=share_link">5주차 데모</a></li>
+  </ul>
+
+<h2> 🧑‍💻 기술 공유 </h2>
+  <ul>
+    <li><a href="https://drive.google.com/file/d/1beCg1zo_QayYRg-IJg8BouKy7FuIG4sI/view?usp=share_link">2주차 기술 공유 - 하늘이</a></li>
+    <li><a href="https://malchafrappuccino.tistory.com/145">5주차 기술 공유 - 김유탁</a></li>
+  </ul>
+
 <h2> 👨‍👩‍👧‍👦 미팅 </h2>
   <details>
     <summary>
@@ -87,28 +109,6 @@
       <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9DD">5주차 개인 회고록</a></li>
     </ul>
   </details>
-
-<h2> 💻 개발 </h2>
-  <ul>
-    <li><a href="">기술 스택</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-SwiftLint">SwiftLint</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EB%8F%84%EC%A6%88%EC%96%B8~~">도즈언~</a></li>
-  </ul>
-
-<h2> 🎤 팀 발표 </h2>
-  <ul>
-    <li><a href="https://drive.google.com/file/d/1sN_qABmoTb_ywVdxsy8XwFCULjLteUwM/view?usp=sharing">1주차 설계 공유</a></li>
-    <li><a href="https://drive.google.com/file/d/1XO-XRefFovfPKqBfcMMDIP9GxbIsp3-a/view?usp=share_link">2주차 데모</a></li>
-    <li><a href="https://drive.google.com/file/d/1o95SvrdaPwAERO10-Q-exOpQi2CzHX43/view?usp=share_link">3주차 데모</a></li>
-    <li><a href="https://drive.google.com/file/d/17ogdEHlLECdLJDcT_0t3UuOXViRTO2vT/view?usp=share_link">4주차 데모</a></li>
-    <li><a href="https://drive.google.com/file/d/1GywhDgghjs_Y4gEB0dqTy00uKR0QunKj/view?usp=share_link">5주차 데모</a></li>
-  </ul>
-
-<h2> 🧑‍💻 기술 공유 </h2>
-  <ul>
-    <li><a href="https://drive.google.com/file/d/1beCg1zo_QayYRg-IJg8BouKy7FuIG4sI/view?usp=share_link">2주차 기술 공유 - 하늘이</a></li>
-    <li><a href="https://malchafrappuccino.tistory.com/145">5주차 기술 공유 - 김유탁</a></li>
-  </ul>
 
 <h2>
 <a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EC%9E%90%EC%9C%A0%EA%B2%8C%EC%8B%9C%ED%8C%90">🐕 자유게시판</a>
