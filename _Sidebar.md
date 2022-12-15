@@ -54,6 +54,7 @@
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">3주차 스크럼</a></li>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">4주차 스크럼</a></li>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">5주차 스크럼</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">6주차 스크럼</a></li>
     </ul>
   </details>
   <details>
@@ -83,6 +84,8 @@
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차 멘토링</a></li>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">2주차 멘토링</a></li>
       <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">3주차 멘토링</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/4%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">4주차 멘토링</a></li>
+      <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/5%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">5주차 멘토링</a></li>
     </ul>
   </details>
   <details>
