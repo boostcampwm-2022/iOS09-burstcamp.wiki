@@ -18,7 +18,7 @@
        <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/%EB%A6%AC%EB%B7%B0-%EB%B0%A9%EC%8B%9D">리뷰 방식</a></li>
       </ul>
     </li>
-    <li><a href="https://sseungmn.notion.site/Swift-00910faece5b454e80534e7c0f246c59">Swift 컨벤션</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/Swift-%EC%BB%A8%EB%B2%A4%EC%85%98">Swift 컨벤션</a></li>
   </ul>
 
 <h2> 💻 개발 </h2>
