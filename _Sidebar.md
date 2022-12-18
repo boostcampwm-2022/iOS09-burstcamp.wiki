@@ -25,7 +25,6 @@
   <ul>
     <li><a href="">기술 스택</a></li>
     <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-SwiftLint">SwiftLint</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EB%8F%84%EC%A6%88%EC%96%B8~~">도즈언~</a></li>
   </ul>
 
 <h2> 🎤 팀 발표 </h2>
