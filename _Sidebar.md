@@ -18,13 +18,11 @@
        <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/%EB%A6%AC%EB%B7%B0-%EB%B0%A9%EC%8B%9D">리뷰 방식</a></li>
       </ul>
     </li>
-    <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/Swift-%EC%BB%A8%EB%B2%A4%EC%85%98">Swift 컨벤션</a></li>
-  </ul>
-
-<h2> 💻 개발 </h2>
-  <ul>
-    <li><a href="">기술 스택</a></li>
-    <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-SwiftLint">SwiftLint</a></li>
+    <li><a href="https://github.com/boostcampwm-2022/iOS09-burstcamp/wiki/Swift-%EC%BB%A8%EB%B2%A4%EC%85%98">Swift 컨벤션</a>
+     <ul>
+       <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-SwiftLint">SwiftLint</a>
+     </ul>
+    </li>
   </ul>
 
 <h2> 🎤 팀 발표 </h2>
