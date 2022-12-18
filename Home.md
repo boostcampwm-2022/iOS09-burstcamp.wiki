@@ -46,8 +46,8 @@
 </div>
 
 ## 기술 공유
-- <a href = "https://drive.google.com/file/d/1beCg1zo_QayYRg-IJg8BouKy7FuIG4sI/view?usp=share_link" />[2주차] S057 하늘이 - Figma로 컴포넌트 만들기 <a> 
-- <a href = "https://malchafrappuccino.tistory.com/145" />[5주차] S011 김유탁 - CellViewModel 만들기 & View Memory Graph Hierarchy로 순환 참조 확인하기 <a> 
+- <a href = "https://drive.google.com/file/d/1beCg1zo_QayYRg-IJg8BouKy7FuIG4sI/view?usp=share_link">[2주차] S057 하늘이 - Figma로 컴포넌트 만들기 </a> 
+- <a href = "https://malchafrappuccino.tistory.com/145">[5주차] S011 김유탁 - CellViewModel 만들기 & View Memory Graph Hierarchy로 순환 참조 확인하기 </a> 
 
 ## 미팅
 | |1주차|2주차|3주차|4주차|5주차|6주차|
