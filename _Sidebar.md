@@ -2,7 +2,7 @@
 
 <h2> 🌈 기획 및 디자인 </h2>
   <ul>
-    <li><a href="https://www.figma.com/file/W7lCvRXHKvO3dB5CHc8wxC/%E1%84%8B%E1%85%A5%E1%86%AF%E1%84%8C%E1%85%AE%E1%86%A8%E1%84%8B%E1%85%A1?node-id=418%3A18292&t=tOQ7gYrjnCocOW7f-1">기획서</a></li>
+    <li><a href="https://www.figma.com/file/bwhydGnZD9aPGEPmkWPdH2/%EC%96%BC%EC%A3%BD%EC%95%84?node-id=0%3A1&t=DFcmDAhrSvP1HanS-1">기획서</a></li>
     <li><a href="https://github.com/boostcampwm-2022/iOS09-eoljug-a/wiki/%EB%94%94%EC%9E%90%EC%9D%B8">디자인</a></li>
   </ul>
 
